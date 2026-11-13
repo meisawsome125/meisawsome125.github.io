@@ -1,0 +1,10 @@
+#die {
+  height: 100px;
+  width: 100px;
+  border-radius: 20px;
+  background-color: rgb(6, 212, 184); /* Feel free to customize */
+  
+}
+body{
+  background-color: black;
+}
